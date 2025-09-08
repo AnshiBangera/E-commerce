@@ -1,0 +1,107 @@
+/* General styles */
+body {
+  font-family: Arial, sans-serif;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header */
+header img {
+  
+  width: 350px;
+  height: 200px;
+  text-align: center;
+}
+
+/* Main container */
+main {
+  margin-top: 30px;
+  width: 90%;
+  max-width: 400px;
+  justify-content: center;
+}
+body{
+  background-image: url(LV.jpg);
+  background-repeat: no-repeat;
+  background-size:cover;
+
+}
+
+/* Welcome Box */
+.auth-box {
+  background: #ccc;
+  padding: 20px;
+  margin: 10px;
+   border: none;
+  border-radius: 8px;
+color: blanchedalmond;
+  text-align: center;
+  justify-content: center;
+ 
+}
+
+.auth-box button {
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #006241;
+  color: white;
+  font-size: 16px;
+}
+
+.auth-box button:hover {
+  background: #004d33;
+}
+.auth-box catalogue img{
+  width: 200px;
+  height: 100px;
+}
+
+/* Forms */
+.form {
+  background: white;
+  margin-top: 20px;
+  padding: 50px;
+  border-radius: 12px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.2);
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+}
+
+.form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.form input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.form button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #006241;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background: #004d33;
+}
+
+
